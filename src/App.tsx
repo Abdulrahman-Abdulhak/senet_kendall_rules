@@ -1,9 +1,11 @@
 import "./styles/App.css";
 
+import { GameView } from "./features/game";
+
 function App() {
   return (
-    <div className="flex-center min-h-screen bg-slate-900 text-slate-100">
-      Test
+    <div className="app">
+      <GameView />
     </div>
   );
 }
